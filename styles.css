@@ -1,0 +1,351 @@
+body {
+    background: rgb(247, 247, 247);
+    font-family: 'Archivo', sans-serif;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+    border-bottom: 4px solid #5c5050;
+    position: sticky;
+    top: 0;
+    background-color: #ffffff;
+    z-index: 1000;
+}
+
+.logo img {
+    height: 50px;
+}
+
+.header nav {
+    display: flex;
+    align-items: center;
+}
+
+.header nav a {
+    margin: 0 15px;
+    color: #000000;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s;
+    font-size: 20px;
+}
+
+.header nav a:hover {
+    color: #c80000;
+}
+
+/* Hero section styles */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 60px 0;
+}
+
+.hero-content {
+    flex: 1;
+    max-width: 600px;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+}
+
+.hero-image {
+    max-width: 500px;
+    height: auto;
+}
+
+.cta-button {
+    display: inline-block;
+    background-color: #c80000;
+    color: #fff;
+    text-decoration: none;
+    padding: 15px 30px;
+    border-radius: 5px;
+    font-weight: 700;
+    transition: background-color 0.3s;
+}
+
+.cta-button:hover {
+    background-color: #c80000;
+}
+
+/* Features section styles */
+.features {
+    display: flex;
+    justify-content: space-between;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+    padding: 40px;
+    margin-top: 40px;
+}
+
+.feature {
+    flex: 1;
+    max-width: 300px;
+    text-align: center;
+}
+
+.feature img {
+    width: 60px;
+    height: 60px;
+    margin-bottom: 20px;
+}
+
+.feature h3 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.feature p {
+    color: #666;
+}
+
+/* Ratings section styles */
+.ratings {
+    margin-top: 60px;
+    text-align: center;
+}
+
+.ratings-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: -60px;
+}
+
+.user-avatars {
+    display: flex;
+    align-items: center;
+    margin-right: 20px;
+}
+
+.user-avatars img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    margin-right: 10px;
+}
+
+.ratings-info .stars {
+    color: #331f1f;
+    margin-bottom: 10px;
+}
+
+.ratings-info p {
+    font-weight: 500;
+}
+
+/* Reviews section styles */
+.reviews {
+    background-color: #fff;
+    padding: 60px 20px;
+    margin-top: 60px;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+}
+
+.reviews h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 40px;
+}
+
+.review-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 40px;
+}
+
+.review {
+    background-color: #f7f7f7;
+    padding: 30px;
+    border-radius: 10px;
+    width: 100%;
+    max-width: 400px;
+}
+
+.review-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.user-avatar img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    margin-right: 15px;
+}
+
+.user-info h3 {
+    font-size: 1.2rem;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.stars {
+    color: #c80000;
+}
+
+.review p {
+    font-size: 1rem;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.read-more {
+    color: #c80000;
+    font-weight: 500;
+    text-decoration: none;
+}
+
+.read-more:hover {
+    color: #c80000;
+}
+
+hr {
+    height: 2.5px;
+    width: 63%;
+    background-color: #c80000;
+    border-color: #005dc8;
+}
+
+.hr2 {
+    height: 2.5px;
+    width: 40%;
+    background-color: #c80000;
+    border-color: #c80000;
+}
+
+.reference h2 {
+    margin-top: 80px;
+    text-align: center;
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 40px;
+}
+
+.images-proofs .imgizq {
+    width: 50%;
+    margin-left: 24%;
+    margin-bottom: -105px;
+}
+
+.float {
+    position: fixed;
+    width: 60px;
+    height: 60px;
+    bottom: 40px;
+    right: 40px;
+    background-color: #c80000;
+    color: #FFF;
+    border-radius: 50px;
+    text-align: center;
+    font-size: 30px;
+    box-shadow: 2px 2px 3px #999;
+    z-index: 100;
+}
+
+.my-float {
+    margin-top: 16px;
+}
+
+.pie-pagina {
+    width: 100%;
+}
+
+.pie-pagina .grupo-1 {
+    width: 100%;
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-gap: 50px;
+    padding: 45px 0px;
+}
+
+.pie-pagina .grupo-1 .box figure {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.pie-pagina .grupo-1 .box figure {
+    display: flex; /* Activar Flexbox */
+    justify-content: center; /* Centrar horizontalmente */
+    align-items: center; /* Centrar verticalmente */
+    margin: 0 auto; /* Asegura que esté centrado si Flexbox no lo soluciona */
+    text-align: center; /* En caso de elementos internos adicionales */
+}
+
+.pie-pagina .grupo-1 .box figure img {
+    
+    width: 190px;
+    height: 190px;
+    border-radius: 50%; /* Mantiene la forma circular */
+    object-fit: cover;
+    margin: 0; /* Elimina márgenes que desplacen la imagen */
+}
+.pie-pagina .grupo-1 .box h2 {
+    color: #000000;
+    margin-bottom: 25px;
+    font-size: 20px;
+}
+
+.pie-pagina .grupo-1 .box p {
+    color: #000000;
+    margin-bottom: 10px;
+}
+
+.pie-pagina .grupo-1 .red-social a {
+    display: inline-block;
+    text-decoration: none;
+    width: 45px;
+    height: 45px;
+    line-height: 45px;
+    color: #fff;
+    margin-right: 10px;
+    background-color: #0d2033;
+    text-align: center;
+    transition: all 300ms ease;
+}
+
+.pie-pagina .grupo-1 .red-social a:hover {
+    color: #c80000;
+}
+
+.pie-pagina .grupo-2 {
+    background-color: #ffffff;
+    padding: 15px 10px;
+    text-align: center;
+    color: #030303;
+}
+
+.pie-pagina .grupo-2 small {
+    font-size: 15px;
+}
